@@ -142,13 +142,13 @@ uint16_t* ctr_encipher(uint16_t* M, size_t num_blocks, uint16_t round_keys[3], u
 }
 
 // =========================================================
-// MAIN - CIFRADO (ALICE)
+// MAIN - CIFRADO
 // =========================================================
 int main() {
     srand((unsigned int)time(NULL));
     char file_pt[100], file_k[100], file_out[100];
 
-    printf("=== TBC16-CTR ENCRYPTION (ALICE) ===\n");
+    printf("=== TBC16-CTR ENCRYPTION ===\n");
     
     // Generación obligatoria de material (sobrescribe lo anterior)
     printf("[*] Generando nuevo material criptografico...\n");
