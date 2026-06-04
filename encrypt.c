@@ -174,7 +174,7 @@ int main() {
     fread(pt_buffer, 1, len, f_in);
     fclose(f_in);
 
-    // Preparar material criptografico (leyendo los que acabamos de generar)
+    //  material criptografico 
     uint16_t K = read_key(file_k);
     uint8_t* S = read_sbox("MRCH_sbox.txt");
     uint8_t P[8];
